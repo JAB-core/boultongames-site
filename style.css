@@ -47,6 +47,11 @@ section>h2{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.01em;margin-bot
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:8px}
 .status{font:600 .85rem/1 var(--body);padding:9px 12px;border-radius:10px;background:var(--amber);color:var(--amber-ink)}
 .site{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.play{display:inline-flex;align-items:center;gap:8px;font:700 1rem/1 var(--body);padding:13px 18px;border-radius:12px;background:var(--amber);color:var(--amber-ink);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s}
+.play:hover{transform:translateY(-1px)}
+.play svg{width:18px;height:18px}
+.new{display:inline-block;margin-top:8px;font:700 .72rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:var(--ff-2);color:#fff}
+div.game:hover{transform:none}
 
 .ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .way{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
