@@ -1,0 +1,13 @@
+# Boulton Games
+
+> Boulton Games is a one-person independent game studio in Fredericksburg, Virginia, run by Jeremy Boulton. It makes ad-free games for Android that you pay for once.
+
+## Games
+
+- [Deducely](https://deducely.app/): six daily sudoku races for Android, the same puzzles for everyone: Classic, X-Sudoku, Killer, Mini 6x6, Flurry and Samurai. [How to play](https://deducely.app/learn/). [Google Play](https://play.google.com/store/apps/details?id=com.boultongames.deducely).
+- [Flicker Flaw](https://flickerflaw.com/): a spot-the-difference game against the clock, where one tile in a growing grid is different. [Google Play](https://play.google.com/store/apps/details?id=com.flickerflaw.game).
+
+## Links
+
+- [Privacy policy](https://boultongames.com/privacy/)
+- Contact: hello@boultongames.com
