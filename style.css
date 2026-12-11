@@ -36,6 +36,8 @@ section>h2{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.01em;margin-bot
 .game:hover{transform:translateY(-3px)}
 .game.ff{background:linear-gradient(160deg,var(--ff),#0b1e3f 70%)}
 .game.dd{background:linear-gradient(160deg,var(--dd),#2e2596 70%)}
+.game.jm{background:linear-gradient(160deg,#8f2a22,#2a1416 70%)}
+.game.jm .new{background:var(--amber);color:var(--amber-ink)}
 .game .head{display:flex;gap:18px;align-items:center;padding:28px 28px 0}
 .game img{width:96px;height:96px;border-radius:22px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .game h3{font-size:1.9rem;letter-spacing:-.01em}
