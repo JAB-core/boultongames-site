@@ -6,7 +6,7 @@
 
 - [Deducely](https://deducely.app/): six daily sudoku races for Android, the same puzzles for everyone: Classic, X-Sudoku, Killer, Mini 6x6, Flurry and Samurai. [How to play](https://deducely.app/learn/). [Google Play](https://play.google.com/store/apps/details?id=com.boultongames.deducely).
 - [Flicker Flaw](https://flickerflaw.com/): a spot-the-difference game against the clock, where one tile in a growing grid is different. [Google Play](https://play.google.com/store/apps/details?id=com.flickerflaw.game).
-- [Judge Mental](https://boulton-games.itch.io/judge-mental): a free comedy courtroom brawler for the browser and Windows. Play as a tiny judge with a giant gavel through 25 cases. Also on [Newgrounds](https://boulton-games.newgrounds.com/games).
+- [Judge Mental](https://boulton-games.itch.io/judge-mental): a free comedy courtroom brawler for the browser and Windows. Play as a tiny judge with a giant gavel through 25 cases.
 
 ## Links
 
